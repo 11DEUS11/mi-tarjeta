@@ -1,1 +1,58 @@
 @import "tailwindcss";
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 2rem;
+}
+
+@media (min-width: 640px) {
+  .tarjeta {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+}
+
+.tarjeta img {
+  display: block;
+  height: 6rem;
+  border-radius: 9999px;
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .tarjeta img {
+    margin: 0;
+    flex-shrink: 0;
+  }
+}
+
+.info {
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .info {
+    text-align: left;
+  }
+}
+
+.name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.role {
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.role2 {
+  font-weight: 400;
+  color: #4b5563;
+}

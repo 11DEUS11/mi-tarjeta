@@ -6,8 +6,7 @@ function App() {
 
   return (
     <>
-      <div>
-        <h1>Tarjeta de presentación</h1>
+      <div className="h-screen w-screen flex items-center justify-center bg-gray-900">
         <Tarjeta />
       </div>
     </>
